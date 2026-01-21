@@ -2,7 +2,7 @@
 
 Nesta etapa, foram utilizadas estatísticas descritivas e visualizações básicas para compreender a distribuição de streams, identificar artistas e músicas mais populares e explorar relações iniciais entre características musicais e popularidade.
 
-### Bloxplot
+### Boxplot
 Um boxplot de streams foi utilizado para analisar a distribuição geral, identificar valores extremos e compreender a dispersão dos dados.
 
 <img width="990" height="490" alt="output1" src="https://github.com/user-attachments/assets/cdd0c960-9f84-40cf-a697-ddc79c4a22bf" />
