@@ -22,3 +22,11 @@ Um gráfico de dispersão foi utilizado para analisar a relação entre dançabi
 <img width="1189" height="590" alt="output4" src="https://github.com/user-attachments/assets/396ff1eb-51ed-4b20-a7d4-5567dfd642b2" />
 
 
+> English
+In this stage, basic descriptive statistics and visualizations were used to understand the distribution of streams, identify the most popular artists and songs, and explore initial relationships between musical features and popularity.
+
+- A streams boxplot was used to analyze the overall distribution, detect outliers, and assess data dispersion.
+- A bar chart displayed the **top 10 most streamed artists of 2023**, based on the total number of streams per artist.
+- Another bar chart highlighted the **top 10 most streamed songs**, enabling direct comparison among the most popular tracks.
+- A scatter plot was used to explore the **relationship between danceability and number of streams**, searching for early patterns between musical characteristics and popularity.
+- Stream values were formatted into thousands, millions, and billions to improve visualization readability.
