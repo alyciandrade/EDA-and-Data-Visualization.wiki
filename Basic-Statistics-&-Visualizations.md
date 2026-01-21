@@ -19,7 +19,7 @@ Outro gráfico de barras destacou as 10 músicas mais ouvidas do ano, permitindo
 
 ### Relação entre dançabilidade e número de streams
 Um gráfico de dispersão foi utilizado para analisar a relação entre dançabilidade (%) e número de streams, buscando padrões iniciais entre características musicais e popularidade.
-<img width="1100" height="690" alt="output4" src="https://github.com/user-attachments/assets/396ff1eb-51ed-4b20-a7d4-5567dfd642b2" />
+<img width="1189" height="490" alt="output4" src="https://github.com/user-attachments/assets/396ff1eb-51ed-4b20-a7d4-5567dfd642b2" />
 
 
 > English
