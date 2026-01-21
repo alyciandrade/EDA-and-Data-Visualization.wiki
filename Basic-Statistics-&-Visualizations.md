@@ -10,12 +10,12 @@ Um boxplot de streams foi utilizado para analisar a distribuição geral, identi
 ### 10 artistas mais ouvidos de 2023
 Um gráfico de barras apresentou os *10 artistas mais ouvidos de 2023*, considerando o total de streams acumulados por artista.
 
-<img width="1990" height="989" alt="output" src="https://github.com/user-attachments/assets/ac16bf4e-6ad3-464e-87ea-45c1a6082882" />
+<img width="990" height="490" alt="output" src="https://github.com/user-attachments/assets/ac16bf4e-6ad3-464e-87ea-45c1a6082882" />
 
 ### 10 músicas mais ouvidas do ano
 Outro gráfico de barras destacou as 10 músicas mais ouvidas do ano, permitindo a comparação direta entre os maiores sucessos.
 
-<img width="1990" height="989" alt="output3" src="https://github.com/user-attachments/assets/a81b611e-8fee-47a2-b6ec-cc6e26c31a77" />
+<img width="990" height="490" alt="output3" src="https://github.com/user-attachments/assets/a81b611e-8fee-47a2-b6ec-cc6e26c31a77" />
 
 ### Relação entre dançabilidade e número de streams
 Um gráfico de dispersão foi utilizado para analisar a relação entre dançabilidade (%) e número de streams, buscando padrões iniciais entre características musicais e popularidade.
