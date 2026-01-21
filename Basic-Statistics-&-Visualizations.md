@@ -23,6 +23,7 @@ Um gráfico de dispersão foi utilizado para analisar a relação entre dançabi
 
 
 > English
+
 In this stage, basic descriptive statistics and visualizations were used to understand the distribution of streams, identify the most popular artists and songs, and explore initial relationships between musical features and popularity.
 
 - A streams boxplot was used to analyze the overall distribution, detect outliers, and assess data dispersion.
